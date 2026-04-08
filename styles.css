@@ -145,25 +145,6 @@ ul.nav-links a:hover {
   margin-bottom: 1.5rem;
 }
 
-.profile-photo-container {
-  margin-bottom: 2rem;
-}
-
-.profile-photo {
-  width: 140px;
-  height: 140px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--accent-1);
-  box-shadow: 0 0 20px rgba(0, 242, 254, 0.3);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.profile-photo:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 30px rgba(0, 242, 254, 0.5);
-}
-
 .hero p {
   font-size: 1.2rem;
   color: var(--text-secondary);
