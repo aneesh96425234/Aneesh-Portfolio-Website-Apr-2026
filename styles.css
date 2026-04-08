@@ -42,6 +42,7 @@ h1, h2, h3, h4 {
 .gradient-text {
   background: var(--gradient);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
 }
@@ -144,6 +145,25 @@ ul.nav-links a:hover {
   margin-bottom: 1.5rem;
 }
 
+.profile-photo-container {
+  margin-bottom: 2rem;
+}
+
+.profile-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent-1);
+  box-shadow: 0 0 20px rgba(0, 242, 254, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(0, 242, 254, 0.5);
+}
+
 .hero p {
   font-size: 1.2rem;
   color: var(--text-secondary);
@@ -177,9 +197,18 @@ ul.nav-links a:hover {
   border: 1px solid var(--surface-border);
 }
 
+.hero-cta .btn-secondary {
+  margin-right: 1rem;
+}
+
+.hero-cta .btn-secondary:last-child {
+  margin-right: 0;
+}
+
 .btn-secondary:hover {
   background: rgba(255, 255, 255, 0.08);
 }
+
 
 /* Grid Layouts for Sections */
 .section-title {
